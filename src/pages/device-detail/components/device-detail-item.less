@@ -1,0 +1,50 @@
+
+.device-detail-item {
+  display: flex;
+  align-items: center;
+  padding: 30px 20px;
+  font-size: 34px;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px 20px 0;
+  &.offline {
+    color: #d8d8d8;
+  }
+  &-icon {
+    width: 40px;
+    height: 40px;
+  }
+  &-name {
+    margin-left: 20px;
+  }
+  &-value {
+    margin-left: 20px;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    // overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  &-right {
+    width: 18px;
+    height: 28px;
+    margin-left: 20px;
+  }
+}
+
+.device-model-view {
+  align-items: center;
+  flex:1;
+  justify-content: space-between;
+  display: flex;
+  &-item {
+    flex:1;
+    margin-left: 40px;
+    background-color: #ececec;
+    border-radius: 18px;
+    text-align:center;
+    align-items: center;
+    padding: 10px 20px;
+  }
+}

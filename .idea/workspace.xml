@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="81c6d361-5f79-44c9-ab77-be078770bd5f" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/src/assets/guide2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/apalm.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/cardGj.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/location.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/opalm.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/sx.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/zd1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/images/zjmGj.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/position/position.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/position/position.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/position/position.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/switchname/palm.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/switchname/palm.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/switchname/palm.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/travel-mode/travel-mode.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/travel-mode/travel-mode.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/device-detail/travel-mode/travel-mode.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/devices/add/images/oka.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/utils/qqmap-wx-jssdk1.2/qqmap-wx-jssdk.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/utils/qqmap-wx-jssdk1.2/qqmap-wx-jssdk.min.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/project.config.json" beforeDir="false" afterPath="$PROJECT_DIR$/project.config.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assets/guide.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/assets/guide.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/bind-phone/bind-phone.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/bind-phone/bind-phone.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/bind-phone/bind-smphone.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/bind-phone/bind-smphone.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/components/device-detail-item.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/components/device-detail-item.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/dpointswitch/dpointswitch.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/dpointswitch/dpointswitch.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/dpointswitch/dpointswitch.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/dpointswitch/dpointswitch.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/device.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/images/device.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/logo-yh.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/images/logo-yh.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/miniqr.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/product.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/images/product.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/setting.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/images/setting.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/images/wi1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/index.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/index.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/setting.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/setting.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/setting.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/setting.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-detail/switchname/poff/pofffinger.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/device-detail/switchname/poff/pofffinger.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-info/device-info.config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-info/device-info.less" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/device-info/device-info.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/guide.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/guide.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/index.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/index.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/not-found.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/not-found.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/search-devices.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/search-devices.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/add/select-wifi.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/add/select-wifi.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/device/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/device/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/index.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/index.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/index.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/index.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/devices/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/devices/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.wxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.wxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.wxss" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/callmus/callmus.wxss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/index-me.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/index-me.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/index-me.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/index-me.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/messset/messset.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/messset/messset.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/messset/messset.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/messset/messset.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/package.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/package.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/phonepack/phonepack.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/phonepack/phonepack.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/phonepack/phonepack.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/phonepack/phonepack.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/serverpro/serverpro.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/serverpro/serverpro.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/serverpro/serverpro.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/serverpro/serverpro.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/smpack/smpack.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/smpack/smpack.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/package/smpack/smpack.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/package/smpack/smpack.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/packrecord/pack/pack.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/packrecord/pack/pack.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/packrecord/packdetail/packdetail.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/packrecord/packdetail/packdetail.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/packrecord/packrecord.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/packrecord/packrecord.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/packrecord/packrecord.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/packrecord/packrecord.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/adddevice/adddevice.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/adddevice/adddevice.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/adddevice/adddevice.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/adddevice/adddevice.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/guidance/guidance.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/guidance/guidance.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/guidance/guidance.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/guidance/guidance.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/question.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/question.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/question.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/question.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/setmessage/setmessage.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/setmessage/setmessage.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/setmessage/setmessage.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/setmessage/setmessage.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index-me/question/sother/sother.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/index-me/question/sother/sother.config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/login/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/login/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/recode/recode.less" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/recode/recode.less" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/recode/recode.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/recode/recode.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yarn.lock" beforeDir="false" afterPath="$PROJECT_DIR$/yarn.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/pages/devices/add/search-devices.tsx" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="F:\sofe\IntelliJ IDEA 2020.2.4\plugins\maven\lib\maven3" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="PackageJsonUpdateNotifier">
+    <dismissed value="$PROJECT_DIR$/package.json" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="20zYAtZcFAvXC5FQHtq9qdVlRmz" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="abbreviatePackageNames" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/project/mini-sofebox/audi/safebox-mini10100&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.stylelint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.stylelint&quot;: &quot;F:\\project\\yh-sofebox\\project\\safebox-mini\\node_modules\\stylelint&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;yarn&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;E:\\project\\mini-sofebox\\audi\\safebox-mini10100\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\project\mini-sofebox\audi\safebox-mini10100\src\pages\device-detail\bind-phone" />
+      <recent name="E:\project\mini-sofebox\audi\safebox-mini10100\src\pages\devices\add" />
+      <recent name="E:\project\mini-sofebox\audi\safebox-mini10100\src\pages\device-detail" />
+      <recent name="E:\project\mini-sofebox\audi\safebox-mini10100\src\assets" />
+      <recent name="E:\project\mini-sofebox\youhaoAll\yhsafebox-mini34910\src\pages\device-detail\position" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\project\mini-sofebox\youhaoAll\yhsafebox-mini34910\src\pages\device-detail" />
+      <recent name="E:\project\mini-sofebox\youhaoAll\yhsafebox-mini34910\src\pages\device-detail\images" />
+      <recent name="E:\project\mini-sofebox\youhaoAll\yhsafebox-mini34910\src\pages\utils" />
+      <recent name="E:\project\mini-sofebox\youhaoAll\yhsafebox-mini34910\src\components" />
+      <recent name="F:\project\yh-sofebox\youhaoAll\safebox-mini\src\pages\device-detail\images" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="81c6d361-5f79-44c9-ab77-be078770bd5f" name="Default Changelist" comment="" />
+      <created>1637048743587</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1637048743587</updated>
+      <workItem from="1637048745076" duration="890000" />
+      <workItem from="1637050042936" duration="8338000" />
+      <workItem from="1637107781757" duration="24429000" />
+      <workItem from="1637198157844" duration="18310000" />
+      <workItem from="1637383730740" duration="13031000" />
+      <workItem from="1637541235915" duration="8260000" />
+      <workItem from="1637571112594" duration="3457000" />
+      <workItem from="1637631956343" duration="654000" />
+      <workItem from="1637634134098" duration="5010000" />
+      <workItem from="1637713925969" duration="11178000" />
+      <workItem from="1637738423691" duration="6245000" />
+      <workItem from="1637799028486" duration="12795000" />
+      <workItem from="1637820241872" duration="12357000" />
+      <workItem from="1637885403559" duration="13718000" />
+      <workItem from="1637911669645" duration="4826000" />
+      <workItem from="1637972056495" duration="16082000" />
+      <workItem from="1637997236900" duration="6683000" />
+      <workItem from="1638144682486" duration="15602000" />
+      <workItem from="1638231427950" duration="597000" />
+      <workItem from="1638253050914" duration="5699000" />
+      <workItem from="1638326435136" duration="4486000" />
+      <workItem from="1638403673219" duration="9247000" />
+      <workItem from="1638436741925" duration="2905000" />
+      <workItem from="1638490297649" duration="10916000" />
+      <workItem from="1638507785454" duration="11520000" />
+      <workItem from="1638576905805" duration="3378000" />
+      <workItem from="1638749448765" duration="5731000" />
+      <workItem from="1638837295054" duration="2413000" />
+      <workItem from="1638922488347" duration="14313000" />
+      <workItem from="1638947444469" duration="4792000" />
+      <workItem from="1639010774589" duration="587000" />
+      <workItem from="1639011618749" duration="1476000" />
+      <workItem from="1639013319966" duration="17468000" />
+      <workItem from="1639037166467" duration="3691000" />
+      <workItem from="1639094717771" duration="19152000" />
+      <workItem from="1639121383016" duration="5436000" />
+      <workItem from="1639181545747" duration="22408000" />
+      <workItem from="1639209520760" duration="5326000" />
+      <workItem from="1639355743496" duration="1195000" />
+      <workItem from="1639717138341" duration="14270000" />
+      <workItem from="1639786835694" duration="25571000" />
+      <workItem from="1639960596536" duration="2679000" />
+      <workItem from="1640047070529" duration="633000" />
+      <workItem from="1640152414169" duration="26000" />
+      <workItem from="1645408232207" duration="98000" />
+      <workItem from="1645419398882" duration="32299000" />
+      <workItem from="1645662448362" duration="16656000" />
+      <workItem from="1645690686958" duration="12580000" />
+      <workItem from="1645764561325" duration="5266000" />
+      <workItem from="1645859976736" duration="1181000" />
+      <workItem from="1646008519040" duration="869000" />
+      <workItem from="1646010864906" duration="3969000" />
+      <workItem from="1646639606586" duration="6026000" />
+      <workItem from="1647047095682" duration="23639000" />
+      <workItem from="1647216679617" duration="5469000" />
+      <workItem from="1647838670618" duration="7966000" />
+      <workItem from="1648256513595" duration="12745000" />
+      <workItem from="1648360120200" duration="847000" />
+      <workItem from="1648426239806" duration="1274000" />
+      <workItem from="1648430678475" duration="4273000" />
+      <workItem from="1648442332898" duration="6750000" />
+      <workItem from="1648539800803" duration="1075000" />
+      <workItem from="1648541289733" duration="6841000" />
+      <workItem from="1648599114923" duration="16298000" />
+      <workItem from="1648685737761" duration="1248000" />
+      <workItem from="1648860941833" duration="7357000" />
+      <workItem from="1648874559832" duration="10081000" />
+      <workItem from="1648953656050" duration="1547000" />
+      <workItem from="1648955291951" duration="810000" />
+      <workItem from="1648961790115" duration="835000" />
+      <workItem from="1648963524093" duration="2378000" />
+      <workItem from="1649321797916" duration="1440000" />
+      <workItem from="1649376558860" duration="12229000" />
+      <workItem from="1649393604604" duration="912000" />
+      <workItem from="1649395939114" duration="5087000" />
+      <workItem from="1649465083894" duration="724000" />
+      <workItem from="1649739815263" duration="362000" />
+      <workItem from="1649740193152" duration="9018000" />
+      <workItem from="1649752936232" duration="3076000" />
+      <workItem from="1649810230994" duration="5036000" />
+      <workItem from="1649827207520" duration="5763000" />
+      <workItem from="1649899942689" duration="76000" />
+      <workItem from="1650508836866" duration="1553000" />
+      <workItem from="1650515953464" duration="593000" />
+      <workItem from="1651733041365" duration="1456000" />
+      <workItem from="1651798394193" duration="17000" />
+      <workItem from="1652410563968" duration="1365000" />
+      <workItem from="1652511883764" duration="1292000" />
+      <workItem from="1653108463644" duration="1213000" />
+      <workItem from="1653109834725" duration="25000" />
+      <workItem from="1653118188877" duration="659000" />
+      <workItem from="1653265389213" duration="2138000" />
+      <workItem from="1653705833015" duration="6243000" />
+      <workItem from="1653888494993" duration="41000" />
+      <workItem from="1653888568022" duration="4089000" />
+      <workItem from="1653894544253" duration="2468000" />
+      <workItem from="1653956977864" duration="2117000" />
+      <workItem from="1655441611372" duration="1700000" />
+      <workItem from="1665128577752" duration="5020000" />
+      <workItem from="1665190495833" duration="4163000" />
+      <workItem from="1665198823322" duration="1585000" />
+      <workItem from="1668067516966" duration="304000" />
+      <workItem from="1669855308446" duration="638000" />
+      <workItem from="1669871247075" duration="385000" />
+      <workItem from="1669872248905" duration="22000" />
+      <workItem from="1669944652981" duration="901000" />
+      <workItem from="1669960479058" duration="1192000" />
+      <workItem from="1675151380924" duration="31000" />
+      <workItem from="1677043383057" duration="2359000" />
+      <workItem from="1677460229651" duration="1314000" />
+      <workItem from="1677632264256" duration="12524000" />
+      <workItem from="1677739937998" duration="4515000" />
+      <workItem from="1677808058800" duration="381000" />
+      <workItem from="1677808846714" duration="1456000" />
+      <workItem from="1678158663522" duration="1296000" />
+      <workItem from="1678414434067" duration="1747000" />
+      <workItem from="1679185823670" duration="3277000" />
+      <workItem from="1679361244025" duration="1093000" />
+      <workItem from="1679547618052" duration="1268000" />
+      <workItem from="1683527225091" duration="14000" />
+      <workItem from="1684732372737" duration="1890000" />
+      <workItem from="1684896398728" duration="1152000" />
+      <workItem from="1685408721113" duration="17000" />
+      <workItem from="1686271964037" duration="589000" />
+      <workItem from="1687659487753" duration="230000" />
+      <workItem from="1689554432112" duration="1496000" />
+      <workItem from="1693530024191" duration="2447000" />
+      <workItem from="1693615347983" duration="7952000" />
+      <workItem from="1694592899536" duration="1021000" />
+      <workItem from="1698039445011" duration="9367000" />
+      <workItem from="1698114519696" duration="4128000" />
+      <workItem from="1698195723985" duration="3178000" />
+      <workItem from="1698200488731" duration="10498000" />
+      <workItem from="1698280576217" duration="16872000" />
+      <workItem from="1698366404535" duration="9816000" />
+      <workItem from="1698452207461" duration="6847000" />
+      <workItem from="1698626113207" duration="3838000" />
+      <workItem from="1698711932325" duration="4539000" />
+      <workItem from="1698798943993" duration="4679000" />
+      <workItem from="1698890978130" duration="687000" />
+      <workItem from="1698893334914" duration="909000" />
+      <workItem from="1698976996404" duration="4583000" />
+      <workItem from="1698987573206" duration="3980000" />
+      <workItem from="1699058030405" duration="8429000" />
+      <workItem from="1699233872239" duration="16861000" />
+      <workItem from="1699317757187" duration="3234000" />
+      <workItem from="1699338918428" duration="1281000" />
+      <workItem from="1699491937070" duration="1891000" />
+      <workItem from="1699512581823" duration="5197000" />
+      <workItem from="1699577496543" duration="13687000" />
+      <workItem from="1699666538174" duration="3059000" />
+      <workItem from="1699855470389" duration="9757000" />
+      <workItem from="1699924899521" duration="3624000" />
+      <workItem from="1699928545726" duration="4830000" />
+      <workItem from="1699937995472" duration="2275000" />
+      <workItem from="1699948766271" duration="3027000" />
+      <workItem from="1700017722852" duration="948000" />
+      <workItem from="1700024625245" duration="9111000" />
+      <workItem from="1700095629775" duration="19201000" />
+      <workItem from="1700123912940" duration="1616000" />
+      <workItem from="1700183449659" duration="7968000" />
+      <workItem from="1700196014119" duration="9948000" />
+      <workItem from="1700207148805" duration="484000" />
+      <workItem from="1700208687309" duration="2918000" />
+      <workItem from="1700268803261" duration="10794000" />
+      <workItem from="1700541988628" duration="622000" />
+      <workItem from="1700787013374" duration="701000" />
+      <workItem from="1700871225939" duration="1632000" />
+      <workItem from="1701068284884" duration="343000" />
+      <workItem from="1701134591723" duration="1215000" />
+      <workItem from="1701151782195" duration="5552000" />
+      <workItem from="1701159604857" duration="2897000" />
+      <workItem from="1701217732027" duration="6312000" />
+      <workItem from="1701408051484" duration="15904000" />
+      <workItem from="1702342844943" duration="3093000" />
+      <workItem from="1702347637124" duration="3383000" />
+      <workItem from="1702356306660" duration="1245000" />
+      <workItem from="1702363384599" duration="6053000" />
+      <workItem from="1702426677786" duration="13254000" />
+      <workItem from="1702694010039" duration="2334000" />
+      <workItem from="1702703418660" duration="129000" />
+      <workItem from="1702884225714" duration="4405000" />
+      <workItem from="1702947095327" duration="10000" />
+      <workItem from="1703574286799" duration="365000" />
+      <workItem from="1703574858084" duration="2586000" />
+      <workItem from="1703638673042" duration="15770000" />
+      <workItem from="1703660900728" duration="2264000" />
+      <workItem from="1703663600363" duration="1182000" />
+      <workItem from="1703666054515" duration="629000" />
+      <workItem from="1703722542417" duration="2418000" />
+      <workItem from="1703732525799" duration="8826000" />
+      <workItem from="1703809144278" duration="727000" />
+      <workItem from="1704244507678" duration="40000" />
+      <workItem from="1705455516586" duration="16000" />
+      <workItem from="1705455961948" duration="4000" />
+      <workItem from="1710223370714" duration="4931000" />
+      <workItem from="1710289051293" duration="2897000" />
+      <workItem from="1710296317827" duration="2193000" />
+      <workItem from="1710299906355" duration="1580000" />
+      <workItem from="1710305127631" duration="5238000" />
+      <workItem from="1710310392635" duration="8313000" />
+      <workItem from="1710376387406" duration="15432000" />
+      <workItem from="1710480346001" duration="9020000" />
+      <workItem from="1710549381440" duration="55000" />
+      <workItem from="1710549448092" duration="16000" />
+      <workItem from="1710553559177" duration="6498000" />
+      <workItem from="1710729432041" duration="5967000" />
+      <workItem from="1710921412783" duration="214000" />
+      <workItem from="1710980260541" duration="1431000" />
+      <workItem from="1711073951859" duration="1579000" />
+      <workItem from="1711181024451" duration="1406000" />
+      <workItem from="1711325580724" duration="15131000" />
+      <workItem from="1711418247941" duration="5787000" />
+      <workItem from="1711499839059" duration="1198000" />
+      <workItem from="1711595624549" duration="31000" />
+      <workItem from="1711601545458" duration="2297000" />
+      <workItem from="1711696363925" duration="1333000" />
+      <workItem from="1711707156052" duration="1871000" />
+      <workItem from="1711709229260" duration="1461000" />
+      <workItem from="1711762570119" duration="1201000" />
+      <workItem from="1711933671521" duration="2324000" />
+      <workItem from="1712726168137" duration="5325000" />
+      <workItem from="1712811607735" duration="160000" />
+      <workItem from="1712825868413" duration="1183000" />
+      <workItem from="1712881483321" duration="1060000" />
+      <workItem from="1712908602272" duration="1929000" />
+      <workItem from="1712967033674" duration="45000" />
+      <workItem from="1713250891092" duration="1924000" />
+      <workItem from="1713341935922" duration="163000" />
+      <workItem from="1713494604836" duration="493000" />
+      <workItem from="1713594419323" duration="29000" />
+      <workItem from="1713751173060" duration="674000" />
+      <workItem from="1713768886272" duration="5221000" />
+      <workItem from="1713834971849" duration="16707000" />
+      <workItem from="1713924085395" duration="94000" />
+      <workItem from="1714369873360" duration="1254000" />
+      <workItem from="1714788708920" duration="4931000" />
+      <workItem from="1714872969386" duration="2097000" />
+      <workItem from="1714889340839" duration="217000" />
+      <workItem from="1714891841655" duration="2722000" />
+      <workItem from="1714957565364" duration="386000" />
+      <workItem from="1714957989938" duration="527000" />
+      <workItem from="1715144569045" duration="10877000" />
+      <workItem from="1715215649263" duration="4921000" />
+      <workItem from="1715308172213" duration="1235000" />
+      <workItem from="1715317390538" duration="5804000" />
+      <workItem from="1715386820841" duration="133000" />
+      <workItem from="1715820512292" duration="3246000" />
+      <workItem from="1715911807075" duration="27000" />
+      <workItem from="1722323678146" duration="3843000" />
+      <workItem from="1722328564611" duration="1148000" />
+      <workItem from="1722384849766" duration="19978000" />
+      <workItem from="1722471791133" duration="14233000" />
+      <workItem from="1722502431007" duration="999000" />
+      <workItem from="1723508381658" duration="13000" />
+      <workItem from="1723619905017" duration="4902000" />
+      <workItem from="1723682314891" duration="8015000" />
+      <workItem from="1724132196210" duration="8880000" />
+      <workItem from="1724201014639" duration="11694000" />
+      <workItem from="1724288396195" duration="1390000" />
+      <workItem from="1724463930159" duration="3000" />
+      <workItem from="1724720817526" duration="7000" />
+      <workItem from="1724810061336" duration="17000" />
+      <workItem from="1725859889501" duration="3639000" />
+      <workItem from="1725934173697" duration="2481000" />
+      <workItem from="1726017952060" duration="18000" />
+      <workItem from="1728955051163" duration="1838000" />
+      <workItem from="1729211872592" duration="17000" />
+      <workItem from="1730265217135" duration="1564000" />
+      <workItem from="1730359226920" duration="12000" />
+      <workItem from="1736750722030" duration="1346000" />
+      <workItem from="1736755374756" duration="945000" />
+      <workItem from="1736990528543" duration="1237000" />
+      <workItem from="1737249323268" duration="494000" />
+      <workItem from="1741150837888" duration="3755000" />
+      <workItem from="1741586219809" duration="2030000" />
+      <workItem from="1741659858646" duration="1417000" />
+      <workItem from="1741754428104" duration="31000" />
+      <workItem from="1747297993118" duration="2430000" />
+      <workItem from="1747625341359" duration="796000" />
+      <workItem from="1750297416928" duration="961000" />
+      <workItem from="1750311257513" duration="1041000" />
+      <workItem from="1750814465181" duration="1882000" />
+      <workItem from="1750819626586" duration="26000" />
+      <workItem from="1752026716491" duration="859000" />
+      <workItem from="1752539664846" duration="22000" />
+      <workItem from="1755150176227" duration="1614000" />
+      <workItem from="1755160126339" duration="1255000" />
+      <workItem from="1757397606526" duration="499000" />
+      <workItem from="1757403933011" duration="17000" />
+      <workItem from="1760663289705" duration="73000" />
+      <workItem from="1760663717806" duration="435000" />
+      <workItem from="1763685931419" duration="848000" />
+      <workItem from="1765782922940" duration="1978000" />
+      <workItem from="1765851232678" duration="1469000" />
+      <workItem from="1765930751925" duration="3000" />
+      <workItem from="1766120084631" duration="427000" />
+      <workItem from="1766384851069" duration="2000" />
+      <workItem from="1766565505548" duration="5000" />
+      <workItem from="1767576699576" duration="8000" />
+      <workItem from="1767749543840" duration="357000" />
+      <workItem from="1768354296544" duration="793000" />
+      <workItem from="1768543527908" duration="1347000" />
+      <workItem from="1768546152514" duration="1053000" />
+      <workItem from="1769750683923" duration="88000" />
+      <workItem from="1772081255893" duration="30000" />
+      <workItem from="1773983557940" duration="310000" />
+      <workItem from="1774059921929" duration="630000" />
+      <workItem from="1774402601548" duration="1496000" />
+      <workItem from="1784956201100" duration="2454000" />
+      <workItem from="1785911226596" duration="1323000" />
+      <workItem from="1787552019421" duration="21000" />
+      <workItem from="1791595462826" duration="279000" />
+      <workItem from="1795137741353" duration="6278000" />
+      <workItem from="1795239509221" duration="40000" />
+      <workItem from="1795241048659" duration="275000" />
+      <workItem from="1796004126156" duration="34000" />
+      <workItem from="1797155476026" duration="1155000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/libs/gizwits-sdk/sdk.ts</url>
+          <line>816</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/pages/devices/add/search-devices.tsx</url>
+          <line>138</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

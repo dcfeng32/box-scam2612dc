@@ -1,0 +1,155 @@
+.re {
+  background-color: #ffffff;
+  font-size: 36px;
+  height: 100%;
+
+  &-head {
+    padding-top: 60px;
+    background-color: #ffffff;
+    font-size: 36px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+
+
+  &-open-head {
+
+    &.open {
+      margin-left: 80px;
+      margin-right: 80px;
+    }
+
+    &.alarm {
+      margin-left: 80px;
+      margin-right: 80px;
+    }
+  }
+
+  &-alarm-head {
+    margin-right: 80px;
+  }
+
+  &-line {
+    margin-top: 2px;
+    height: 1px;
+    background-color: #e6e6e6;
+    width: 76%;
+    margin-left: 18%;
+  }
+
+  &-lineColor {
+    &.open {
+      height: 2px;
+      margin-top: -2px;
+      background-color: #5b79fe;
+      width: 34%;
+      margin-left: 6%;
+    }
+
+    &.alarm {
+      height: 2px;
+      margin-top: -2px;
+      background-color: #5b79fe;
+      width: 34%;
+      margin-left: 60%;
+    }
+  }
+
+
+  &-re-content {
+    display: flex;
+    flex-direction: row;
+    padding: 40px 60px 10px 60px;
+  }
+
+  &-re-contentYH {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #ffffff;
+  }
+
+  &-lineHead {
+    margin-top: 10px;
+    height: 1px;
+    background-color: #e6e6e6;
+    width: 88%;
+    margin-left: 6%;
+  }
+
+  &-content-left {
+    //background-color: red;
+    image {
+      padding-top: 10px;
+      padding-right: 10px;
+      width: 66px;
+      height: 66px;
+    }
+  }
+
+  &-time {
+    margin-top: 6px;
+    font-size: 26px;
+    color: rgb(140, 140, 140);
+  }
+
+  &-content {
+    font-size: 32px;
+    color: black;
+  }
+
+  &-content-lefts {
+    image {
+      padding-top: 64px;
+      padding-right: 20px;
+      width: 66px;
+      height: 66px;
+      display: block; /* 移除图片底部默认的空间 */
+      margin: 0 auto; /* 居中图片（如果容器宽度大于图片宽度）*/
+
+    }
+  }
+
+  &-content-leftss {
+    display: flex;
+    flex-direction: row;
+  }
+
+  &-line-recode {
+    height: 1px;
+    width: 78%;
+    margin-left: 18%;
+    background-color: #e6e6e6;
+  }
+
+  &-lines {
+    margin-top: 10px;
+    height: 60px;
+    width: 100%;
+  }
+
+}
+
+.conImg {
+  padding-top: 10px;
+  padding-right: 10px;
+  width: 56px;
+  height: 56px;
+}
+
+
+.recode-null {
+  font-size: 32px;
+  color: #aaaaaa;
+  text-align: center;
+  align-items: center;
+  padding-top: 300px;
+  padding-bottom: 30px;
+
+  image {
+    width: 160px;
+    height: 160px;
+  }
+}

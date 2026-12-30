@@ -1,0 +1,51 @@
+<!--pages/device-set/device-info.wxml-->
+
+<view>
+  <view class="infoNameTil" style="height: 1px;"></view>
+  <view class="infoName">
+    <view class="infoName2">
+      <view>ID：</view>
+      <view>{{id}}</view>
+    </view>
+
+  </view>
+  <view class="infoName">
+    <view class="infoName2">
+      <view>MAC：</view>
+      <view>{{mac}}</view>
+    </view>
+  </view>
+  <view class="infoName">
+    <view class="infoName2">
+      <view>RSSI：</view>
+      <view>{{rssi}}</view>
+    </view>
+  </view>
+  <view class="infoName">
+    <view class="infoName2">
+      <view>DID：</view>
+      <view>{{did}}</view>
+    </view>
+  </view>
+
+   <view style="font-size: 30rpx;font-weight: 600;background-color: #f5f5f5;margin: 50rpx 0 0 20rpx;">
+     WiFi信号强度
+   </view>
+
+   <view style="font-size: 22rpx;color: rgb(155, 155, 155);margin-top: 15rpx;padding-left: 45rpx;">
+     最近10次消息参考值:
+   </view>
+   <view style="font-size: 22rpx;color: rgb(155, 155, 155);margin-top: 10rpx ;padding-left: 45rpx;">
+     RSSI ≤ 70，WiFi信号稳定；
+   </view>
+   <view style="font-size: 22rpx;color: rgb(155, 155, 155);margin-top: 10rpx;padding-left: 45rpx;">
+     RSSI > 70，信号偏弱可能会收不到开箱、报警、远程等消息；
+   </view>
+
+   <view style="width:90%;height: 480rpx;margin-top: 30rpx;text-align: center; break-inside: 15rpx;background-color: rgb(255, 255, 255);padding-top: 30rpx;margin-left: 5%;">
+     <canvas canvas-id="columnCanvas" style="width: 90%;height: 480rpx;margin-left: 5%;margin-top: 10rpx;">
+     </canvas>
+   </view>
+
+
+</view>

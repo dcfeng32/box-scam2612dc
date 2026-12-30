@@ -1,0 +1,234 @@
+
+
+.fontColorBox,
+
+.fontColorBox1 {
+  /* 文字默认颜色 */
+  color: black;
+}
+
+.navBox {
+  /* 顶部tab盒子样式 */
+  width: 100%;
+  height: 80rpx;
+  background: rgb(255, 255, 255);
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15rpx 0;
+}
+
+/* 最后一个tab标题的样式 */
+/* .navBox view:last-child {
+
+  padding-left: 20%;
+} */
+
+.titleBox {
+  width: 100rpx;
+  /* 未选中文字的样式 */
+  color: rgb(168, 170, 175);
+  font-size: 34rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lineBox,
+.notLineBox {
+  /* 选中及未选中底线共同样式 */
+  width: 100rpx;
+  height: 8rpx;
+}
+
+.lineBox {
+  /* 选中底线样式 */
+  background: rgb(43, 44, 45);
+  margin-top: 16rpx;
+  border-radius: 4rpx;
+}
+
+.notLineBox {
+  /* 未选中底线样式 */
+  background: transparent;
+}
+
+.swiperTtemBox {
+  /* 底部内容样式 */
+  height: 100vh;
+  overflow: scroll;
+  /* margin: 0rpx 0rpx; */
+  background: white;
+  font-size: 28rpx;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* 页面切换 */
+
+
+
+/* 遮罩层 */
+/* pages/index/components/buy/index.wxss */
+
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+.empty-box {
+  flex: 1;
+  background-color: transparent;
+}
+
+/* 内容视图 */
+
+.content {
+  width: 100vw;
+  background: rgba(255, 255, 255, 1);
+  opacity: 1;
+  border-radius: 20px 20px 0px 0px;
+  z-index: 1001;
+}
+
+
+
+
+/* modal按钮 */
+
+.button {
+  width: 100vw;
+  padding: 4rpx 20rpx 10rpx 40rpx;
+}
+
+.button>view {
+  width: calc(100% - 80rpx);
+  height: 98rpx;
+  border-radius: 50rpx;
+  line-height: 98rpx;
+  text-align: center;
+  font-size: 32rpx;
+  font-family: PingFang SC;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 1);
+  background: yellowgreen;
+  opacity: 1;
+}
+
+
+/* 内部切换栏 */
+.tab-h {
+  height: 80rpx;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  line-height: 80rpx;
+  background: #F7F7F7;
+  font-size: 16px;
+  white-space: nowrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+}
+
+.tab-item {
+  margin: 0 36rpx;
+  display: inline-block;
+}
+
+.tab-item.active {
+  color: #4675F9;
+  position: relative;
+}
+
+.tab-item.active:after {
+  content: "";
+  display: block;
+  height: 8rpx;
+  width: 52rpx;
+  background: #4675F9;
+  position: absolute;
+  bottom: 0;
+  left: 5rpx;
+  border-radius: 16rpx;
+}
+
+.item-ans {
+  width: 100%;
+  display: flex;
+  flex-grow: row no-wrap;
+  justify-content: space-between;
+  padding: 30rpx;
+  box-sizing: border-box;
+  height: 180rpx;
+  align-items: center;
+  border-bottom: 1px solid #F2F2F2;
+}
+
+.avatar {
+  width: 100rpx;
+  height: 100rpx;
+  position: relative;
+  padding-right: 30rpx;
+}
+
+.avatar .img {
+  width: 100%;
+  height: 100%;
+}
+
+.avatar .doyen {
+  width: 40rpx;
+  height: 40rpx;
+  position: absolute;
+  bottom: -2px;
+  right: 20rpx;
+}
+
+.expertInfo {
+  font-size: 12px;
+  flex-grow: 2;
+  color: #B0B0B0;
+  line-height: 1.5em;
+}
+
+.expertInfo .name {
+  font-size: 16px;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.askBtn {
+  width: 120rpx;
+  height: 60rpx;
+  line-height: 60rpx;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 60rpx;
+  border: 1px solid #4675F9;
+  color: #4675F9;
+}
+
+.tab-content {
+  margin-top: 80rpx;
+}
+
+.scoll-h {
+  height: 100%;
+}

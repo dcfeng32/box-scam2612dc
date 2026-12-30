@@ -1,0 +1,56 @@
+.device {
+  padding: 20px;
+  margin: 0 20px 20px;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgb(0 0 0 0.09);
+  &:last-child {
+    margin-bottom: 0;
+  }
+  &-icon {
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+  }
+  &-content {
+    flex: 1;
+    &-top {
+      margin-bottom: 10px;
+    }
+    &-top,
+    &-bottom {
+      display: flex;
+      align-items: center;
+    }
+  }
+  &-name {
+    padding-right: 80px;
+    position: relative;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1;
+    text {
+      margin-right: 20px;
+      color: #2f2f2f;
+    }
+    &.offline {
+      color: rgba(0, 0, 0, .5);
+    }
+  }
+  &-online {
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+    &-text {
+      font-size: 20px;
+      color: rgba(0, 0, 0, .5);
+    }
+  }
+  &-power {
+    width: 80px;
+    height: 80px;
+  }
+}

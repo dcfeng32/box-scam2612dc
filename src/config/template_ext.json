@@ -1,0 +1,10 @@
+{
+  "gizwits": {
+    "appID": "96e03b7759f84d8b9782c5f5718bceb8",
+    "appSecret": "8f784d3bf67341389c6c7ebf82739159"
+  },
+  "cloudServceInfo": {
+    "openAPIInfo": "api.gizwits.com",
+    "aepInfo": "https://aep-app.gizwits.com"
+  }
+}

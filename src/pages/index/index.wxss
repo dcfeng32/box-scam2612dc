@@ -1,0 +1,122 @@
+page {
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+#viewTimerTxt {
+  padding-top: 40rpx;
+  color: #ffffff;
+  font-size: 30rpx;
+  margin: 0rpx 0rpx 25rpx 0rpx 
+}
+
+#idTimerCount {
+  color: #007fff;
+  font-size: 70rpx;
+  margin: 3rpx ;
+
+}
+
+#idTimerCountS {
+  color: #ffffff;
+  font-size: 30rpx;
+}
+
+.topBg {
+  width: 100%;
+  height: 400rpx;
+  text-align: center;
+  background-color: rgb(18, 150, 219);
+}
+
+.buttomBg {
+  margin-top: 65rpx;
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+  background-color: #ffffff
+  
+}
+
+.btnOK {
+  background-color: rgb(75, 231, 140);
+  width: 230rpx;
+  height: 92rpx;
+  color: #fff;
+}
+
+.btnCancel {
+  background-color: rgb(216, 81, 57);
+  width: 230rpx;
+  height: 92rpx;
+  color: #fff;
+}
+
+.btnClose {
+  background-color: rgb(18, 150, 219);
+  padding-left: 80rpx;
+  padding-right: 80rpx;
+  color: #fff;
+}
+
+.btnCloseA {
+  background-color: rgb(18, 150, 219);
+  padding-left: 80rpx;
+  padding-right: 80rpx;
+  color: #fff;
+}
+
+.viewBGG {
+  text-align: center;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+}
+
+.imgBox {
+  width: 170rpx;
+  height: 180rpx;
+  padding: 20rpx;
+}
+
+.imghpBox {
+  width: 395rpx;
+  height: 505rpx;
+  padding: 30rpx;
+  margin-top: 50rpx;
+}
+
+.viewImg {
+  text-align: center;
+}
+
+.viewImgA {
+  text-align: center;
+  margin-top: 80rpx;
+}
+
+.viewButtom {
+  margin-top: -120rpx;
+  width: 90%;
+  height: 660rpx;
+  background-color: #fff;
+  border-radius: 20rpx;
+}
+
+.msgText {
+  text-align: center;
+  margin-top: 40rpx;
+  margin-bottom: 60rpx;
+  color: #747574;
+  font-size: 32rpx;
+}
+
+.msgTitle {
+  text-align: center;
+  padding: 30rpx;
+  color: #747574;
+  font-size: 32rpx;
+}

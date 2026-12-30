@@ -1,0 +1,46 @@
+.input-modal {
+  width: 600px;
+  height: 368px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin-left: -300px;
+  margin-top: -184px;
+  border-radius: 16px;
+  background-color: #fff;
+  &-header {
+    text-align: center;
+    line-height: 100px;
+    padding: 0 20px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  &-content {
+    padding: 40px 40px 80px;
+    border-bottom: 1px solid rgba(0, 0, 0, .08);
+    input {
+      border-bottom: 1px solid rgba(60, 144, 255, .5);
+      height: 2em;
+    }
+  }
+  &-bottom {
+    display: flex;
+    button {
+      flex: 1;
+    }
+  }
+}
+
+button.input-modal-button {
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  line-height: 80px;
+  font-size: 32px;
+}
+
+.input-modal-button.confirm {
+  color: #3595fe;
+  border-left: 1px solid rgba(0, 0, 0, .08);
+}

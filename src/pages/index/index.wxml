@@ -1,0 +1,134 @@
+<block wx:if="{{msgHandle == 0}}" xmlns:wx="">
+  <view class="topBg">
+    <view wx:if="{{enterA}}" style="padding-top: 100rpx;">
+      <text style="color:{{numTextColor}}">{{enterAmsg}}</text>
+    </view>
+    <view wx:if="{{enterB}}" class='countDown'>
+      <view id="viewTimerTxt">倒计时</view>
+      <text style="color:{{colorTimerCount}};" id="idTimerCount">{{ countDownNum }}</text>
+      <text style="color:{{numTextColor}};" id="idTimerCountS">秒</text>
+    </view>
+  </view>
+
+  <view wx:if="{{showImg}}">
+    <image class="" showclickClose src="./img/op.png">
+    </image>
+    <image class="" showclickClose src="./img/re.png">
+    </image>
+  </view>
+
+  <view class="viewBGG">
+    <view class="viewButtom">
+      <view wx:if="{{enterA}}">
+        <image class="imghpBox" showclickClose src="./img/box.png">
+        </image>
+      </view>
+      <view wx:if="{{enterB}}">
+        <view style="color:{{colorMsgTitle}};" class="msgTitle">{{msgTitle}}</view>
+        <view class="viewImg">
+          <image class="imgBox" showclickClose src="./img/box.png">
+          </image>
+        </view>
+        <text style="color:{{colorMsgText}};" class="msgText">{{msgText}}</text>
+        <view class="buttomBg">
+          <button wx:if="{{vtbAB}}" class="btnCancel" bindtap="clickCancel">拒绝</button>
+          <button wx:if="{{vtbAB}}" class="btnOK" bindtap="clickOK">同意</button>
+          <navigator open-type="exit" target="miniProgram">
+            <button wx:if="{{vtbAC}}" class="btnClose" bindtap="clickClose">退出</button>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <mp-dialog title="{{dialogTitle}}" show="{{dialogShow}}" bindbuttontap="tapDialogButton" buttons="{{buttons}}">
+    <view>请注意财产安全</view>
+  </mp-dialog>
+
+</block>
+
+
+<block wx:if="{{msgHandle == 1}}">
+  <view class="topBg">
+    <view wx:if="{{enterA}}" style="padding-top: 100rpx;">
+      <text style="color:{{numTextColor}}">{{enterAmsg}}</text>
+    </view>
+    <view class='countDown'>
+      <view style="padding-top: 120rpx;"></view>
+      <text style="font-size: 46rpx;color: #00ff73;">请求已处理</text>
+    </view>
+  </view>
+
+  <view class="viewBGG">
+    <view class="viewButtom">
+      <view wx:if="{{enterB}}">
+        <view class="viewImgA">
+          <image class="imgBox" showclickClose src="./img/box.png">
+          </image>
+        </view>
+        <text style="color:{{colorMsgText}};" class="msgText">远程开箱：已同意</text>
+
+        <view class="buttomBg">
+          <navigator open-type="exit" target="miniProgram">
+            <button class="btnCloseA" bindtap="clickClose">退出</button>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+</block>
+
+<block wx:if="{{msgHandle == 2}}">
+  <view class="topBg">
+    <view wx:if="{{enterA}}" style="padding-top: 100rpx;">
+      <text style="color:{{numTextColor}}">{{enterAmsg}}</text>
+    </view>
+    <view class='countDown'>
+      <view style="padding-top: 120rpx;"></view>
+      <text style="font-size: 46rpx;color: #00ff73;">请求已处理</text>
+    </view>
+  </view>
+  <view class="viewBGG">
+    <view class="viewButtom">
+      <view wx:if="{{enterB}}">
+        <view class="viewImgA">
+          <image class="imgBox" showclickClose src="./img/box.png">
+          </image>
+        </view>
+        <text style="color:{{colorMsgText}}" class="msgText">远程开箱：已拒绝</text>
+        <view class="buttomBg">
+          <navigator open-type="exit" target="miniProgram">
+            <button class="btnCloseA" bindtap="clickClose">退出</button>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+</block>
+
+<block wx:if="{{msgHandle == 3}}">
+  <view class="topBg">
+    <view class='countDown'>
+      <view style="padding-top: 120rpx;"></view>
+      <text style="font-size: 46rpx;color: #00ff73;">请求已失效</text>
+    </view>
+  </view>
+  <view class="viewBGG">
+    <view class="viewButtom">
+      <view wx:if="{{enterB}}">
+        <view class="viewImgA">
+          <image class="imgBox" showclickClose src="./img/box.png">
+          </image>
+        </view>
+        <text class="msgText">
+          远程控制有效时间30秒\n 已超时,如需开箱请重新申请
+        </text>
+        <view class="buttomBg">
+          <navigator open-type="exit" target="miniProgram">
+            <button class="btnCloseA" bindtap="clickClose">退出</button>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+</block>

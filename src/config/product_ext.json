@@ -1,0 +1,15 @@
+{
+  "product_list": [
+    {
+      "categoryId": 260,
+      "name": "智能保险箱",
+      "productKey": "085582ef0c1944cd895ddcdd037ddd2f",
+      "productSecret": "0f979e3954ec46cda83eef90da545f01",
+      "powerAttr": "switch_device",
+      "softAPSSIDPrefix": "XPG-GAgent-",
+      "icon": "https://dmzwechat.u-home-safe.com/images/mite.png",
+      "url": ""
+    }
+  ],
+  "updated_at": 1550218809552
+}

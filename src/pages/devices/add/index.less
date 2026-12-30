@@ -1,0 +1,577 @@
+.add-device {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 900px;
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+
+  &-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 0, 0, .08);
+    height: 120px;
+    padding: 0 20px;
+
+    &-icon {
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      image {
+        display: none;
+      }
+
+      &-back {
+        width: 20px;
+        height: 32px;
+      }
+
+      &-close {
+        width: 24px;
+        height: 24px;
+      }
+
+      &.show image {
+        display: block;
+      }
+    }
+
+    text {
+      flex: 1;
+      text-align: center;
+      font-size: 36px;
+    }
+  }
+
+  &-content {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    left: 0;
+  }
+}
+
+button.add-device-header-icon {
+  border: none;
+  padding: 0;
+  line-height: 1;
+  font-size: 0;
+}
+
+.layout {
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  &-content {
+    flex: 1;
+    padding-top: 20px;
+    overflow: hidden;
+  }
+
+  &-bottom {
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 60px;
+
+    button {
+      width: 260px;
+    }
+  }
+}
+
+.select-wifi {
+  padding: 0 60px;
+
+  &-title {
+    font-size: 40px;
+    margin-bottom: 1rem;
+    text-align: center;
+    margin: 20px 0px 50px 0px;
+  }
+
+  &-desc {
+    text-align: center;
+    margin: 20px 0px 50px 0px;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    padding-bottom: 20px;
+  }
+
+  &-item {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    position: relative;
+
+    &-left {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding-left: 16 rpx;
+      border-bottom: 1px solid rgba(0, 0, 0, .08);
+    }
+
+    input {
+      height: 2.4rem;
+      font-size: 40px;
+    }
+
+    image {
+      width: 32px;
+      margin-right: 18px;
+    }
+
+    &-wifi {
+      height: 24px;
+    }
+
+    &-password {
+      height: 32px;
+    }
+
+    &-eye {
+      position: absolute;
+      right: 0;
+      z-index: 1;
+
+      image {
+        margin-right: 0;
+      }
+    }
+  }
+}
+
+.guide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &-title {
+    font-size: 36px;
+  }
+
+  &-img {
+    width: 200rpx;
+    height: 200rpx;
+    //height: 200px;
+    //margin: 32px 0;
+  }
+
+  &-desc {
+    font-size: 29px;
+    align-items: center;
+    text-align: left;
+    padding: 20px 20px;
+    //margin-right: 20px;
+  }
+
+  &-descP {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 60px;
+    height: 240px;
+  }
+
+  //
+  &-descPd {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 60px;
+
+  }
+
+  &-descA {
+    font-size: 28px;
+    width: 600px;
+    align-items: center;
+    text-align: center;
+  }
+
+  &-descB {
+    font-size: 26px;
+    width: 600px;
+    //color: #fca816;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.searching {
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: none;
+
+  &.show {
+    display: flex;
+  }
+
+  &-round-1,
+  &-round-2,
+  &-round-3 {
+    width: 100px;
+    height: 100px;
+    background-color: #4a93e3;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    opacity: 1;
+    transform: translate3d(-50%, -50%, 0) scale(1);
+    animation: round1 2s ease infinite;
+  }
+
+  &-round-1 {
+    animation-name: round1;
+    animation-delay: 0;
+  }
+
+  &-round-2 {
+    animation-name: round2;
+    animation-delay: .3s;
+  }
+
+  &-round-3 {
+    animation-name: round3;
+    animation-delay: .6s;
+  }
+
+  &-center {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4a93e3;
+    border-radius: 50%;
+    z-index: 1;
+  }
+
+  &-bluetooth {
+    width: 70px;
+    height: 70px;
+    background-image: url('./images/WIFI3.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 50% 50%;
+  }
+
+  &-animation {
+    width: 500px;
+    height: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;;
+    margin-top: 20px;
+  }
+
+  &-text {
+    margin-top: 20px;
+    font-size: 28px;
+  }
+
+  &-progress {
+    margin-top: 20px;
+  }
+}
+
+.search-devices {
+  height: 100%;
+}
+
+.new-device {
+  padding: 20px;
+  border-bottom: 1px solid rgba(0, 0, 0, .08);
+  margin: 0 20px;
+  display: flex;
+  align-items: center;
+
+  &-icon {
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+  }
+
+  &-content {
+    flex: 1;
+
+    &-top {
+      margin-bottom: 10px;
+    }
+
+    &-top,
+    &-bottom {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  &-name {
+    padding-right: 80px;
+    position: relative;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+
+    text {
+      margin-right: 20px;
+    }
+
+    &-edit {
+      position: absolute;
+      width: 30px;
+    }
+  }
+
+  &-online {
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+
+    &-text {
+      font-size: 20px;
+    }
+  }
+
+  &-power {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.tip {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  margin-top: 20px;
+
+  &-icon {
+    width: 48px;
+    height: 48px;
+    margin-left: 30px;
+  }
+
+  &-text {
+    font-size: 28px;
+    margin: 0 20px;
+    padding: 5px;
+    width: 600px;
+  }
+}
+
+@keyframes round1 {
+  0% {
+    transform: translate3d(-50%, -50%, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(5);
+    opacity: 0;
+  }
+}
+
+@keyframes round2 {
+  0% {
+    transform: translate3d(-50%, -50%, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes round3 {
+  0% {
+    transform: translate3d(-50%, -50%, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(3);
+    opacity: 0;
+  }
+}
+
+.add-desc {
+  font-size: 28px;
+  margin-top: 10px;
+  text-align: center;
+  color: #000000;
+}
+
+
+//-----------------------------------------------------------------------
+/* for custom modal */
+.modal-mask {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #878787;
+  opacity: 0.5;
+  overflow: hidden;
+  z-index: 9000;
+  color: #fff;
+}
+
+.modal-content {
+  position: fixed;
+  top: 30%;
+  left: 0;
+  z-index: 9500;
+  width: 560px;
+  height: 800px;
+  overflow: hidden;
+  padding: 110px 50px;
+  background: #ffffff;
+  margin: -180px 48px;
+  border-radius: 30px;
+}
+
+.hide-remoteT {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0px 0px;
+  margin-top: -80px;
+}
+
+.hide-remote-img {
+  width: 60px;
+  height: 60px;
+}
+
+.time {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  //background-color: red;
+}
+
+.time-img {
+  width: 60px;
+  height: 60px;
+  padding-right: 10px;
+}
+
+.timeInterval {
+  font-size: 34px;
+  position: absolute;
+  left: 70px;
+  top: 7px;
+  width: 200px;
+  //background-color: #fca816;
+
+}
+
+.timeIntervalA {
+  font-size: 34px;
+  position: absolute;
+  left: 110px;
+  top: 7px;
+}
+
+.model-title {
+  font-size: 40px;
+  text-align: center;
+  width: 500px;
+  background-color: #ffffff;
+}
+
+.model-img {
+  margin-top: 60px;
+  width: 500px;
+  align-items: center;
+  text-align: center;
+}
+
+.model-img-img {
+  width: 280px;
+  height: 280px;
+  margin: 0 auto
+}
+
+.model-desc {
+  margin-top: 20px;
+  width: 460px;
+  margin-left: 20px;
+  align-items: center;
+  text-align: center;
+  font-size: 30px;
+  color: #4d4d4d;
+  //background-color: #fca816;
+}
+
+.model-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 520px;
+  font-size: 36px;
+  margin-top: 60px;
+  //background-color: #fca816;
+}
+
+.butt-refuse {
+  background-color: rgb(255, 255, 255);
+  color: #e33232;
+  padding: 0 80px;
+}
+
+.butt-ok {
+  background-color: rgb(255, 255, 255);
+  color: #22ec13;
+  padding: 0 80px;
+}
+
+.butt-exit {
+  background-color: rgb(245, 245, 245);
+  padding: 0 150px;
+  margin-top: 60px;
+}
+
+.wifi-content {
+  background-color: #fff;
+
+}
+
+.wifione {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.wifiline {
+  height: 1px;
+  width: 100%;
+  background-color: #000000;
+}
+
+.selWifi {
+  background-color: #3c90ff;
+  color: #ffffff;
+  border-radius: 50px;
+  padding: 8px 20px;
+}
+

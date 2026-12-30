@@ -1,0 +1,149 @@
+.devices {
+  display: flex;
+  flex-direction: column;
+
+  &-header {
+    padding: 40px 28px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #efefef;
+
+    &-title {
+      flex: 1;
+      margin-right: 20px;
+      font-size: 42px;
+    }
+  }
+
+  &-content,
+  &-empty {
+    flex: 1;
+  }
+
+  &-content {
+    background-color: #f5f5f5;
+    overflow: hidden;
+
+    scroll-view {
+      height: 100%;
+      padding: 20px 0;
+      box-sizing: border-box;
+    }
+  }
+}
+
+
+.device {
+  padding: 20px;
+  margin: 0 20px 20px;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgb(0 0 0 0.09);
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &-icon {
+    width: 90px;
+    height: 90px;
+    margin-right: 10px;
+  }
+
+  &-content {
+    flex: 1;
+
+    &-top {
+      margin-bottom: 10px;
+    }
+
+    &-top,
+    &-bottom {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  &-name {
+    padding-right: 80px;
+    position: relative;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1;
+
+    text {
+      margin-right: 20px;
+    }
+
+    &.offline {
+      color: rgba(0, 0, 0, .5);
+    }
+  }
+
+  &-online {
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+
+    &-text {
+      font-size: 12px;
+      color: rgba(0, 0, 0, .5);
+    }
+  }
+
+  &-power {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.edition {
+  position: absolute;
+  width: 100%;
+  bottom: 40 rpx;
+  color: #dadada;
+  font-size: 26px;
+  align-items: center;
+  text-align: center;
+}
+
+.scrolHeight {
+  background-color: #ffffff;
+  height: 800px;
+  display: flex; /* 不设置 enable-flex，不生效 */
+  white-space: nowrap; /* 阻止源码中的文本换行。 */
+}
+
+.nuWifi {
+  text-align: center;
+}
+
+.wifiName {
+  width: 450px;
+  overflow: hidden;
+}
+
+.hideImg {
+  width: 50px;
+  height: 50px;
+}
+
+.modelTitle {
+  text-align: center;
+  font-weight: bold;
+  font-size: 36px;
+  margin-bottom: 30px;
+  margin-top: 0px;
+}
+
+.selButt {
+  text-align: center;
+  background-color: #e8e8e8;
+  padding: 10px 20px;
+  border-radius: 50px;
+  color: #2f2f2f;
+  font-size: 30px;
+}

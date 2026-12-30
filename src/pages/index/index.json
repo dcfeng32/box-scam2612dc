@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "mp-dialog": "../../components/dialog/dialog"
+  },
+  "navigationBarTitleText": "远程控制",
+  "navigationBarBackgroundColor": "#1296db",
+  "navigationBarTextStyle": "white"
+}

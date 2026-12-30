@@ -1,0 +1,52 @@
+page,
+.page {
+  height: 100%;
+}
+
+button[type="primary"] {
+  background: #3595fe;
+}
+
+.button-hover[type="primary"] {
+  color: rgba(255, 255, 255, .6);
+  background: #3c90ff;
+}
+
+button.radius {
+  border-radius: 9999px;
+  padding: 0px 50px;
+}
+
+.loading_dot {
+  display: inline-block;
+  height: 1em;
+  line-height: 1;
+  text-align: left;
+  overflow: hidden;
+}
+
+.loading_dot::before {
+  display: block;
+  content: '...\A..\A.\A';
+  white-space: pre-wrap;
+  animation: loading 2s infinite step-start both;
+}
+
+@keyframes loading {
+	25% { transform: translateY(-3em); }
+	50% { transform: translateY(-2em); }
+	75% { transform: translateY(-1em); }
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, .25);
+  display: none;
+  &.show {
+    display: block;
+  }
+}

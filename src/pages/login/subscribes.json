@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "mp-dialog": "../../components/dialog/dialog"
+  },
+  "navigationBarTitleText": "长按识别关注",
+  "navigationBarBackgroundColor": "#fff",
+  "navigationBarTextStyle": "black"
+}
